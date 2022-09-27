@@ -4,12 +4,9 @@ Welcome to the media-analyzer wiki!
 
 ### Frontend:
  - Django Templates
- - React.js (routing issues with SPA?)
- - Native js
 
 ### Backend
  - Django models
- - Node.js 
 
 ### Rubric:
  - Equal Contribution
