@@ -62,9 +62,7 @@ Yes
 No 
  
 
-No 
- 
-t applicable
+NA
 Question 4.4: Do you provide a comprehensive guide to all your software’s commands, functions and options?*
 Yes
 No 
@@ -80,17 +78,13 @@ Yes
 No 
  
 
-No 
- 
-t applicable
+NA
 Question 4.7: Do you store your documentation under revision control with your source code?*
 Yes
 No 
  
 
-No 
- 
-t applicable
+NA
 Question 4.8: Do you publish your release history e.g. release data, version numbers, key features of each release etc. on your web site or in your documentation?*
 Yes
 No 
@@ -117,9 +111,7 @@ Yes
 No 
  
 
-No 
- 
-t applicable
+NA
 Question 5.5: Does your project have a ticketing system to manage bug reports and feature requests?*
 Yes
 No 
@@ -130,9 +122,7 @@ Yes
 No 
  
 
-No 
- 
-t applicable
+NA
  Q6 - Your software's maintainability
 Question 6.1: Is your software’s architecture and design modular?*
 Yes
@@ -186,33 +176,25 @@ Yes
 No 
  
 
-No 
- 
-t applicable
+NA
 Question 10.3: Are releases tagged in the repository?*
 Yes
 No 
  
 
-No 
- 
-t applicable
+NA
 Question 10.4: Is there a branch of the repository that is always stable? (i.e. tests always pass, code always builds successfully)*
 Yes
 No 
  
 
-No 
- 
-t applicable
+NA
 Question 10.5: Do you back-up your repository?*
 Yes
 No 
  
 
-No 
- 
-t applicable
+NA
 Q11 - Building and installing your software
 Question 11.1: Do you provide publicly-available instructions for building your software from the source code?*
 Yes
@@ -240,26 +222,20 @@ Yes
 No 
  
 
-No 
- 
-t applicable
+NA
 Question 11.6: Does your software list the web address, and licences for all third-party dependencies and say whether the dependencies are mandatory or optional?*
 Yes
 No 
  
 
-No 
- 
-t applicable
+NA
 Question 11.7: Can you download dependencies using a dependency management tool or package manager?*
 e.g. Ivy (http://ant.apache.org/ivy/), Maven (https://maven.apache.org/), Python pip (https://pypi.python.org/pypi/pip) or setuptools (https://pypi.python.org/pypi/setuptools), PHP Composer (https://getcomposer.org/), Ruby gems (https://rubygems.org/), or R PackRat (https://rstudio.github.io/packrat/)
 Yes
 No 
  
 
-No 
- 
-t applicable
+NA
 Question 11.8: Do you have tests that can be run after your software has been built or deployed to show whether the build or deployment has been successful?*
 Yes
 No 
@@ -276,33 +252,25 @@ Yes
 No 
  
 
-No 
- 
-t applicable
+NA
 Question 12.3: Do you use continuous integration, automatically running tests whenever changes are made to your source code?*
 Yes
 No 
  
 
-No 
- 
-t applicable
+NA
 Question 12.4: Are your test results publicly visible?*
 Yes
 No 
  
 
-No 
- 
-t applicable
+NA
 Question 12.5: Are all manually-run tests documented?*
 Yes
 No 
  
 
-No 
- 
-t applicable
+NA
 Q13 - How you engage with your community
 Question 13.1: Does your project have resources (e.g. blog, Twitter, RSS feed, Facebook page, wiki, mailing list) that are regularly updated with information about your software?*
 e.g. release anNo 
@@ -351,9 +319,7 @@ Yes
 No 
  
 
-No 
- 
-t applicable
+NA
 Q14 - How you manage contributions
 Question 14.1: Do you accept contributions (e.g. bug fixes, enhancements, documentation updates, tutorials) from people who are No 
  
@@ -367,25 +333,19 @@ Yes
 No 
  
 
-No 
- 
-t applicable
+NA
 Question 14.3: Is your contributions' policy publicly available?*
 Yes
 No 
  
 
-No 
- 
-t applicable
+NA
 Question 14.4: Do contributors keep the copyright/IP of their contributions?*
 Yes
 No 
  
 
-No 
- 
-t applicable
+NA
 Q15 - Your software's copyright and licensing
 Question 15.1: Does your website and documentation clearly state the copyright owners of your software and documentation?*
 Yes
@@ -407,25 +367,19 @@ Yes
 No 
  
 
-No 
- 
-t applicable
+NA
 Question 15.5: Is your software released under an OSI-approved open-source licence?*
 Yes
 No 
  
 
-No 
- 
-t applicable
+NA
 Question 15.6: Does each of your source code files include a licence header?*
 Yes
 No 
  
 
-No 
- 
-t applicable
+NA
 Question 15.7: Do you have a recommended citation for your software?*
 Yes
 No 
