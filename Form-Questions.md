@@ -396,8 +396,6 @@ Yes
 No 
  
 
-Question 16.3: Do you make timely anNo 
- 
-uncements of the deprecation of components, APIs, etc.?*
+Question 16.3: Do you make timely announcements of the deprecation of components, APIs, etc.?*
 Yes
 No
