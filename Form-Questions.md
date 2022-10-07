@@ -2,6 +2,8 @@ Q1 - What your software does
 Question 1.1: Does your website and documentation provide a clear, high-level overview of your software?*
 Yes
 No
+
+
 Question 1.2: Does your website and documentation clearly describe the type of user who should use your software?*
 Yes
 No
