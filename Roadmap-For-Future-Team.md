@@ -36,3 +36,7 @@ There are numerous NLP or social media analyses future teams can work on, here a
 
 * Send the user an email when triggered some event. For example, user1 can ask to be notified when tweets that have an entity of bitcoin have a surge of negative tweets.
 
+## Bias Detection
+
+* Evaluate the software for bias against marginalized groups. Construct a plan for counteracting this bias in the model.
+
