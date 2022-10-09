@@ -42,5 +42,13 @@
 ## Page, Runserver:
 ![image](https://user-images.githubusercontent.com/43347689/194783429-c57d419f-a629-4e26-9052-e80671e77ce4.png)
 
+# Connor:
+## VS Code, Tests:
+![image](https://user-images.githubusercontent.com/98719323/194785048-c7cd309f-1cfb-41ba-bf72-01f01d94e986.png)
 
+## VS Code, Runserver:
+![image](https://user-images.githubusercontent.com/98719323/194785081-7162e4c4-f367-4fcb-8b9f-84f02c87815d.png)
+
+## Page, Runserver:
+![image](https://user-images.githubusercontent.com/98719323/194785129-b756ed4d-39d7-4cfc-bfaf-41e9f7d0c9be.png)
 
