@@ -19,3 +19,10 @@
 
 ## Page, Runserver:
 ![image](https://user-images.githubusercontent.com/17805516/194780340-1cb57f20-4180-4ec1-bc5b-20bb0c7298d9.png)
+
+# Chen:
+## VS Code, Test:
+
+##VS code, Runserver:
+
+## Page, Runserver
