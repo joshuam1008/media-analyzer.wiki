@@ -22,7 +22,13 @@
 
 # Chen:
 ## VS Code, Test:
+![image](https://user-images.githubusercontent.com/10794555/194780782-ee9a9029-2635-46b4-9318-aba419e10571.png)
+
 
 ## VS code, Runserver:
+![image](https://user-images.githubusercontent.com/10794555/194780861-d5acf525-3b86-4cec-8c72-80c0019e43b3.png)
 
 ## Page, Runserver
+![image](https://user-images.githubusercontent.com/10794555/194780951-2361b2e2-94ac-4e12-b12b-b94678dd832f.png)
+
+
