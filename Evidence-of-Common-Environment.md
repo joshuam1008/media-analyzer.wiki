@@ -31,4 +31,16 @@
 ## Page, Runserver
 ![image](https://user-images.githubusercontent.com/10794555/194780951-2361b2e2-94ac-4e12-b12b-b94678dd832f.png)
 
+# Joshua Mason (joshuam1008):
+## VS Code, Tests:
+![image](https://user-images.githubusercontent.com/43347689/194783086-f3d29d3e-d78c-4636-bf37-deff866a308c.png)
+
+## VS Code, Runserver:
+![image](https://user-images.githubusercontent.com/43347689/194783222-a57f75d1-602d-4c3c-8f7d-98348970e817.png)
+
+
+## Page, Runserver:
+![image](https://user-images.githubusercontent.com/43347689/194783429-c57d419f-a629-4e26-9052-e80671e77ce4.png)
+
+
 
