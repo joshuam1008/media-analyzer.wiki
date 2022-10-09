@@ -6,7 +6,7 @@
 ![image](https://user-images.githubusercontent.com/45209118/194779460-844b6305-8aa8-44e4-8110-0947d90938a4.png)
 
 ## Page, Runserver:
-![image](https://user-images.githubusercontent.com/45209118/194779547-f11538cb-a424-4827-97b3-6cd3fa0625db.png)
+![image](https://user-images.githubusercontent.com/45209118/194780384-fab8fcdb-5781-4569-a297-8bbd734bb0f1.png)
 
 # Rohan:
 ## VS Code, Tests:
